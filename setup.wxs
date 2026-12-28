@@ -1,0 +1,20 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+<Package Name="郴州广电 AI 工作室视频转换器" Manufacturer="郴州市广播电视台AI工作室" Version="1.0.0" UpgradeCode="070599A2-D98C-4267-8229-20CA4B1DA3B6" Scope="perUser" Language="2052" Codepage="65001">
+<MajorUpgrade DowngradeErrorMessage="已安装更新版本。"/>
+<MediaTemplate EmbedCab="yes" CompressionLevel="low"/>
+<Icon Id="studio.ico" SourceFile="app.ico"/>
+<Property Id="ARPPRODUCTICON" Value="studio.ico"/>
+<StandardDirectory Id="LocalAppDataFolder"><Directory Id="Apps" Name="Programs"><Directory Id="INSTALLFOLDER" Name="CZVideo"/></Directory></StandardDirectory>
+<StandardDirectory Id="DesktopFolder"/>
+<StandardDirectory Id="ProgramMenuFolder"/>
+<ComponentGroup Id="FilesGroup" Directory="INSTALLFOLDER">
+<Files Include="dist\CZVideo\**"/>
+<Component Id="Links" Guid="DBAB189A-7B11-484D-A41E-E261FA00FCB1">
+<Shortcut Id="Desktop" Directory="DesktopFolder" Name="郴州广电视频转换器" Target="[INSTALLFOLDER]CZVideo.exe" WorkingDirectory="INSTALLFOLDER" Icon="studio.ico"/>
+<Shortcut Id="Menu" Directory="ProgramMenuFolder" Name="郴州广电视频转换器" Target="[INSTALLFOLDER]CZVideo.exe" WorkingDirectory="INSTALLFOLDER" Icon="studio.ico"/>
+<RegistryValue Root="HKCU" Key="Software\CZTV\CZVideo" Name="installed" Type="integer" Value="1" KeyPath="yes"/>
+</Component>
+</ComponentGroup>
+<Feature Id="Main"><ComponentGroupRef Id="FilesGroup"/></Feature>
+</Package></Wix>
