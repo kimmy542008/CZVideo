@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 from engine import *
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox

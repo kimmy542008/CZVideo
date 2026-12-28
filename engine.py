@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 from pathlib import Path
 import json, subprocess as sp, sys, tempfile, shutil
 

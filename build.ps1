@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 param([Parameter(Mandatory)][string]$FFmpegRoot)
 $ErrorActionPreference='Stop'
 Set-Location $PSScriptRoot

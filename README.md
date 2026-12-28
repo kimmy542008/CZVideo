@@ -1,4 +1,3 @@
-Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 # CZVideo · 郴州广电视频转换器
 
 郴州市广播电视台 AI 工作室开发的 Windows 桌面视频工具。素材在本机处理，无需上传。
