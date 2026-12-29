@@ -4,7 +4,7 @@
 添加视频后可用时间线和入点、出点选段。拖框设置裁剪或固定区域修补，仅用于有权处理的素材。选合并按队列顺序生成 25fps 视频，音画分离生成无声视频和 WAV。旋转素材按原始编码画面处理。
 本版不加载 Python。尚未在 Windows 7 实机验收。旧系统和旧解码器仅建议离线处理可信素材。
 源码 https://github.com/kimmy542008/CZVideo
-FFmpeg https://ffmpeg.org/  x64 使用 7.1.1，x86 使用 @ffmpeg-installer/win32-ia32 4.1.0 和 @ffprobe-installer/win32-ia32 5.1.0，各组件依其原有许可。
+FFmpeg https://ffmpeg.org/  x64 使用 Gyan 2025-06-08-git-5fea5e3e11，x86 使用 @ffmpeg-installer/win32-ia32 4.1.0 和 @ffprobe-installer/win32-ia32 5.1.0，各组件依其原有许可。
 
 构建环境：Windows，.NET Framework 3.5 与 4.x，WiX 5。将对应架构的 FFmpeg、FFprobe 和 LICENSE 放在同一目录。例如在项目根目录运行 PowerShell 命令：
 ./compat/package.ps1 x64 C:\ffmpeg\bin\ffmpeg.exe C:\ffmpeg\bin\ffprobe.exe -Package

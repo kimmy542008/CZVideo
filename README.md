@@ -17,7 +17,7 @@
 
 ## 从源码运行
 
-使用 Windows x64、Python 3.11（含 Tk）、FFmpeg 7.1.1 和 FFprobe。将两个可执行文件加入 PATH，确保 FFmpeg 支持 libx264、libvpx-vp9、libopus、libmp3lame 和 delogo。
+使用 Windows x64、Python 3.11（含 Tk）、FFmpeg Gyan 2025-06-08-git-5fea5e3e11 和 FFprobe。将两个可执行文件加入 PATH，确保 FFmpeg 支持 libx264、libvpx-vp9、libopus、libmp3lame 和 delogo。
 
 ```powershell
 python -m pip install -r requirements.txt
